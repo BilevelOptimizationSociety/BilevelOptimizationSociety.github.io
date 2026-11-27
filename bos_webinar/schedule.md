@@ -161,7 +161,9 @@ Watch recording
 </tr>
 <tr class="speaker-divider">
 <td class="speaker-cell">Lasse Wulf (University of Southern Denmark)</td>
-<td class="recording-cell"><span class="coming-soon">Upcoming</span></td>
+<td class="recording-cell"><a href="https://youtu.be/YLaYrHvVx7o" target="_blank" rel="noopener noreferrer">
+Watch recording
+</a></td>
 </tr>
 <tr>
 <td class="date-cell">November 10, 2026</td>
@@ -171,11 +173,15 @@ Watch recording
 <tr>
 <td rowspan="2" class="date-cell">November 24, 2026</td>
 <td class="speaker-cell">Nagisa Sugishita (HEC Montréal)</td>
-<td class="recording-cell"><span class="coming-soon">Upcoming</span></td>
+<td class="recording-cell"><a href="https://youtu.be/oPwNCS79Q9g" target="_blank" rel="noopener noreferrer">
+Watch recording
+</a></td>
 </tr>
 <tr class="speaker-divider">
 <td class="speaker-cell">Vladimir Stadnichuk (University of Kassel)</td>
-<td class="recording-cell"><span class="coming-soon">Upcoming</span></td>
+<td class="recording-cell"><a href="https://youtu.be/P1jcqmQ8Vx0" target="_blank" rel="noopener noreferrer">
+Watch recording
+</a></td>
 </tr>
 <tr>
 <td class="date-cell">December 8, 2026</td>
