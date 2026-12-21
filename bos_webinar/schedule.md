@@ -186,7 +186,7 @@ Watch recording
 <tr>
 <td class="date-cell">December 8, 2026</td>
 <td class="speaker-cell">Jacqueline Morgan (University of Naples Federico II and CSEF)</td>
-<td class="recording-cell"><a href="../assest/Morgan_slides.pdf" target="_blank" rel="noopener noreferrer">
+<td class="recording-cell"><a href="../assets/Morgan_slides.pdf" target="_blank" rel="noopener noreferrer">
 Slides
 </a></td>
 </tbody>
